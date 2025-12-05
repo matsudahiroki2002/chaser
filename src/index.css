@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Safe area for mobile */
+.safe-area-pb {
+  padding-bottom: env(safe-area-inset-bottom, 20px);
+}
